@@ -1,0 +1,18 @@
+{
+  "name": "tugas-paas-charellino",
+  "version": "1.0.0",
+  "description": "Aplikasi sederhana untuk tugas deployment PaaS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"No automated tests configured\""
+  },
+  "keywords": [],
+  "author": "charellino",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
